@@ -1,7 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
+// Di-host di GitHub Pages: https://khadiam.github.io/edukasi-sampah/
 export default defineConfig({
+  base: '/edukasi-sampah/',
   plugins: [react()],
 })

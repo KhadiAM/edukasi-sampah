@@ -14,7 +14,7 @@ export default function GameBoard({ darkMode, level, setLevel }) {
 
   // FUNGSI SUARA (Pastikan file ada di folder /public)
   const playSound = (isSuccess) => {
-    const audio = new Audio(isSuccess ? '/success.mp3' : '/wrong.mp3');
+    const audio = new Audio(`${import.meta.env.BASE_URL}${isSuccess ? 'success.mp3' : 'wrong.mp3'}`);
     audio.play().catch((err) => console.log("Audio play blocked atau file tidak ada", err));
   };
 
